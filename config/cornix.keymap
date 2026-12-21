@@ -174,12 +174,6 @@
             require-prior-idle-ms = <150>;
         };
 
-        rename_tab {
-            bindings = <&kp LG(F2)>;
-            key-positions = <9 7>;
-            require-prior-idle-ms = <150>;
-        };
-
         group_tabs {
             bindings = <&kp LC(LG(PLUS))>;
             key-positions = <9 8 7>;
@@ -321,7 +315,7 @@
 
             sensor-bindings =
                 <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>,
-                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+                <&inc_dec_kp RIGHT LEFT>;
         };
 
         num_layer {
